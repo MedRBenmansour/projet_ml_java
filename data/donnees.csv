@@ -1,0 +1,7 @@
+id,nom,age,ville,score
+1, Alice ,22,Montreal,88
+2,Bob,,Ottawa,91
+3,alice,22,Montreal,88
+4, Karim ,-5,Toronto,72
+5,Sara,19,,abc
+6,  Nadia,20,Montreal,95
