@@ -16,7 +16,7 @@ public class NettoyageScore implements StrategieNettoyage {
         }
 
         try {
-            double val = Double.parseDouble(d.getScoreBrut());
+            double val = Double.parseDouble(d.getScoreBrut().trim());
             d.setScore(val);
         } catch (NumberFormatException e) {
             d.setScore(0.0);

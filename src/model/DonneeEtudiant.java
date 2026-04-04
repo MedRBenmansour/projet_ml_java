@@ -2,6 +2,8 @@ package model;
 
 import interfaces.Nettoyable;
 
+import static java.lang.Double.isNaN;
+
 public class DonneeEtudiant extends Donnee implements Nettoyable {
     private Integer age;
     private String ville;
@@ -19,12 +21,12 @@ public class DonneeEtudiant extends Donnee implements Nettoyable {
     public boolean valider() {
         // TODO
         // Retourner false si :
-        // - age est négatif
+        // - age est négatif ou null
         if (age == null || age < 0) {
             return false;
         }
         // - score n'est pas numérique
-        if (score == null) {
+        if (score == null || Double.isNaN(score)) {
             return false;
         }
         // - nom est vide

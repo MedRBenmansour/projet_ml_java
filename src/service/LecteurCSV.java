@@ -31,7 +31,7 @@ public class LecteurCSV {
                 // Transformer les colonnes en DonneeEtudiant
                 // Ajouter l'objet à la liste
 
-                if (parties.length != 5) {
+                if (parties.length != 5) {  //ligne invalide
                     continue;
                 }
 
@@ -39,7 +39,7 @@ public class LecteurCSV {
                 try {
                     id = Integer.parseInt(parties[0].trim());
                 } catch (NumberFormatException e) {
-                    continue; // ligne invalide
+                    continue; // id invalide
                 }
 
                 String nom = parties[1];
@@ -47,13 +47,7 @@ public class LecteurCSV {
                 String ville = parties[3];
                 String scoreBrut = parties[4];
 
-                DonneeEtudiant d = new DonneeEtudiant(
-                        id,
-                        nom,
-                        age,
-                        ville,
-                        scoreBrut
-                );
+                DonneeEtudiant d = new DonneeEtudiant(id,nom,age,ville, scoreBrut);
 
                 resultat.add(d);
 

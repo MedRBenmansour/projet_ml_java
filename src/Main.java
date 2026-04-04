@@ -36,8 +36,8 @@ public class Main {
             List<DonneeEtudiant> finales = gestionnaire.supprimerDoublons(valides);
             gestionnaire.afficherRapport(donnees, valides, finales);
 
-            System.out.println("Nombre de lignes lues : " + donnees.size());
-            //System.out.println("TODO : compléter le traitement dans Main / GestionnaireDonnees");
+            // System.out.println("Nombre de lignes lues : " + donnees.size());
+
         } catch (FichierDonneesException e) {
             System.out.println("Erreur fichier : " + e.getMessage());
         } catch (Exception e) {
